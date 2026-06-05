@@ -1,0 +1,306 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  vertical-align: top;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+}
+
+.wrap {
+  position: relative;
+  height: 800px;
+  min-width: 1410px;
+}
+
+.top {
+  height: 700px;
+  display: flex;
+}
+
+header {
+  width: 200px;
+  background: #014c29;
+  padding: 50px 5px;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+nav {
+  position: relative;
+}
+
+nav > ul > li > a {
+  display: block;
+  padding: 10px 20px;
+  color: #9acd84;
+  border: 1px solid #9acd84;
+  border-bottom: 0;
+}
+
+nav > ul > li:last-child > a {
+  border-bottom: 1px solid #9acd84;
+}
+
+nav > ul > li:hover > a {
+  background: #9acd84;
+  color: #333;
+}
+
+.sub {
+  position: absolute;
+  display: none;
+  width: 150px;
+  height: 250px;
+  top: -10px;
+  left: 190px;
+  background: #fff;
+  z-index: 10;
+}
+
+.sub li a {
+  display: block;
+  background: #fff;
+  padding: 10px 20px;
+}
+
+.sub li a:hover {
+  background: #014c29;
+  color: #fff;
+}
+
+.contents {
+  width: 400px;
+  background: #9acd84;
+  padding: 20px 5px;
+}
+
+.notice h2 {
+  width: 120px;
+  color: #fff;
+  text-align: center;
+  font-size: 18px;
+  padding: 10px 0;
+  background: #014c29;
+  border-radius: 15px 15px 0 0;
+}
+
+.notice ul {
+  border-top: 3px solid #014c29;
+  padding: 5px 15px;
+}
+
+.notice ul li {
+  border-bottom: 1px dashed #014c29;
+}
+
+.notice ul li a {
+  position: relative;
+  display: block;
+  padding: 5px 0;
+}
+
+.notice ul li p {
+  width: 260px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.notice ul li .date {
+  position: absolute;
+  top: 5px;
+  right: 0;
+}
+
+.gall {
+  margin-top: 20px;
+}
+
+.gall h2 {
+  width: 120px;
+  color: #fff;
+  text-align: center;
+  font-size: 18px;
+  padding: 10px 0;
+  background: #014c29;
+  border-radius: 15px 15px 0 0;
+}
+
+.gall ul li a {
+  display: block;
+  height: 100%;
+}
+
+.gall ul {
+  border-top: 3px solid #014c29;
+  padding: 5px 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  text-align: center;
+}
+
+.gall ul li img {
+  width: 150px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.gall ul li .txt {
+  font-weight: bold;
+  margin-top: 10px;
+  color: #014c29;
+}
+
+.go {
+  margin-top: 20px;
+}
+
+.go ul {
+  border-top: 3px solid #014c29;
+  padding-top: 50px;
+  display: flex;
+  gap: 30px;
+  text-align: center;
+  justify-content: center;
+}
+
+.go ul li .txt {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.slide {
+  width: calc(100% - 600px);
+  overflow: hidden;
+}
+
+.slide ul li {
+  position: relative;
+  width: 100%;
+  height: 700px;
+}
+
+.slide ul li a {
+  display: block;
+  height: 100%;
+}
+
+.slide ul li.s1 {
+  background: url("/images/s1.jpg") no-repeat center/cover;
+}
+
+.slide ul li.s2 {
+  background: url("/images/s2.jpg") no-repeat center/cover;
+}
+
+.slide ul li.s3 {
+  background: url("/images/s3.jpg") no-repeat center/cover;
+}
+
+.slide ul li .text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #014c29;
+  text-align: center;
+  padding: 20px;
+  border-radius: 20px 0;
+  font-size: 20px;
+  color: #fff;
+}
+
+.slide ul li .text h2 {
+  margin-bottom: 20px;
+}
+
+footer {
+  height: 100px;
+  background: #333;
+  color: #fff;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  padding-left: 10px;
+}
+
+footer ul {
+  display: flex;
+  gap: 20px;
+}
+
+footer ul li {
+  border-right: 1px solid #fff;
+  padding-right: 20px;
+  font-size: 14px;
+}
+
+footer ul li:last-child {
+  border-right: none;
+}
+
+footer .fcopy {
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.popup {
+  position: absolute;
+  display: none;
+  width: 500px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  text-align: center;
+  padding: 20px;
+  border: 2px solid #014c29;
+  border-radius: 20px;
+  z-index: 9999;
+}
+
+.popup h2 {
+  color: #014c29;
+  margin-bottom: 20px;
+}
+
+.popup .text {
+  margin: 20px 0;
+}
+
+.popup .close {
+  text-align: right;
+}
+
+.popup .close button {
+  background: #014c29;
+  padding: 10px;
+  color: #fff;
+}
+
+.popup .close button:hover {
+  background: #333;
+}
